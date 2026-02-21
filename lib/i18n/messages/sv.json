@@ -1,0 +1,18 @@
+{
+  "trendingCompanies": "Trendande bolag",
+  "searchCompanies": "Sök bolag",
+  "searchPlaceholder": "Sök på bolagsnamn eller ticker",
+  "searchButton": "Sök",
+  "searchReset": "Återställ",
+  "noCompaniesFound": "Inga bolag matchade din sökning.",
+  "resultsCountOne": "{count} bolag",
+  "resultsCountOther": "{count} bolag",
+  "companiesListAriaLabel": "Trendande bolag",
+  "openProfileInNewTab": "Öppna profilen för {name} i en ny flik",
+  "loadingCompanies": "Laddar trendande bolag...",
+  "errorLoadingCompanies": "Något gick fel när bolagen laddades.",
+  "tryAgain": "Försök igen",
+  "languageLabel": "Språk",
+  "languageEnglish": "English",
+  "languageSwedish": "Svenska"
+}
