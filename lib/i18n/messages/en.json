@@ -1,0 +1,18 @@
+{
+  "trendingCompanies": "Trending companies",
+  "searchCompanies": "Search companies",
+  "searchPlaceholder": "Search by company name or ticker",
+  "searchButton": "Search",
+  "searchReset": "Reset",
+  "noCompaniesFound": "No companies matched your search.",
+  "resultsCountOne": "{count} company",
+  "resultsCountOther": "{count} companies",
+  "companiesListAriaLabel": "Trending companies",
+  "openProfileInNewTab": "Open {name} profile in a new tab",
+  "loadingCompanies": "Loading trending companies...",
+  "errorLoadingCompanies": "Something went wrong while loading companies.",
+  "tryAgain": "Try again",
+  "languageLabel": "Language",
+  "languageEnglish": "English",
+  "languageSwedish": "Svenska"
+}

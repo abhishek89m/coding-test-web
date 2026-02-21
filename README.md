@@ -35,7 +35,7 @@ You are free to refactor, restructure, or modernize the project as you see fit, 
 
 ## Installation
 
-This project is based on NextJS 13, and requires node 16.13.0 or higher.
+This project is based on Next.js 15, and requires Node.js 20 or higher.
 
 **Installation**
 
@@ -82,3 +82,59 @@ The time you spend on this test is not limited. The idea is to take your time, r
 Technical constraints
 
 - Use React 17+ and TypeScript
+
+---
+
+## Submission notes
+
+### What I changed
+
+- Refactored the page into smaller, focused modules.
+- Added typed company domain models and a repository layer for data access.
+- Reworked the UI to a clean, minimalist list implementation aligned with the provided design direction.
+- Added predictable UI states (loading, empty, and error).
+- Added lightweight i18n with `en` and `sv` dictionaries.
+- Added runtime validation with Zod at API boundaries:
+  - query parsing and normalization
+  - response payload validation
+- Added focused tests for:
+  - API query parsing behavior
+  - API handler behavior (`200`, `400`, `405`)
+  - list item rendering + accessibility label output
+  - browser-level e2e smoke flows (language switch + search)
+- Added CI workflow for automated quality checks:
+  - lint
+  - unit tests
+  - e2e tests
+  - production build
+- Modernized the framework baseline:
+  - Next.js 15 + React 19 + TypeScript 5
+  - removed deprecated `@next/font`
+  - removed legacy `experimental.appDir` config
+  - migrated metadata from `app/head.tsx` to `app/layout.tsx`
+  - migrated linting to ESLint CLI (away from deprecated `next lint`)
+
+### Why this scope
+
+This version intentionally prioritizes readability, maintainability, and reliability over breadth.  
+The assignment asks for production-minded quality, so the focus is on strong boundaries and clear tradeoffs rather than large platform additions.
+
+### Commands
+
+```bash
+npm install
+npm run dev
+npm run test
+npm run test:e2e
+npm run test:e2e:prod
+npm run lint
+npm run build
+```
+
+### Follow-up improvements (not included in v1)
+
+- Introduce persistent storage (SQLite + Prisma/Drizzle).
+- Add containerization setup.
+- Expand accessibility and interaction polish with automated a11y checks.
+- Publish markdown documentation as a small static docs site.
+- Add visual regression checks for critical UI states.
